@@ -1,13 +1,11 @@
 ---
+layout: page
 title: Packaging Knowledge
 icon: fas fa-book-open
 order: 1
 ---
 
-# Packaging Knowledge
-
-Explore practical packaging knowledge, technical
-insights and industry developments.
+Explore practical packaging knowledge, technical insights and industry developments.
 
 ## Flexible Packaging
 
